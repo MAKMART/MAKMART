@@ -5,11 +5,11 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=makmart" alt="makmart" /></a> </p>
 
-- 🔭 I’m currently working on **a game engine** && **a rust project**
+- 🔭 I’m currently working on **a game engine for learning**
 
-- 🌱 I’m currently learning **Vulkan, C++ and Rust and computer architecture**
+- 🌱 I’m currently learning **Vulkan, C++, computer architecture**
 
-- 👯 I’m looking to collaborate on **graphics programming in C++/Rust**
+- 👯 I’m looking to collaborate on **graphics programming in C++ and low level software**
 
 - 💬 Ask me about **C++, voxel engines, computer graphics**
 
